@@ -1,3 +1,1 @@
-[PROJECT_DOCUMENTATION - Lecture Hall Booking System.pdf](https://github.com/user-attachments/files/15913820/PROJECT_DOCUMENTATION.-.Lecture.Hall.Booking.System.pdf)
-[TECHNICAL DOCUMENTATION-Lecture hall booking system.pdf](https://github.com/user-attachments/files/15913827/TECHNICAL.DOCUMENTATION-Lecture.hall.booking.system.pdf)
-[VENUEVISTA user Guide.pdf](https://github.com/user-attachments/files/15913831/VENUEVISTA.user.Guide.pdf)
+Welcome to the Lecture Hall Booking System wiki! This documentation provides an in-depth look at our project, including detailed guides on architecture, user roles, API usage, security measures, performance considerations, and deployment.
